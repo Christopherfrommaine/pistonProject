@@ -49,11 +49,12 @@ moveBlockTo(6, -1, door)
 retractCustom([11, 17, 18], door)
 
 # 7th
-moveFromFile(door, "opening/7th_piston_optimized.txt", State(
-    'ppppppppp p po pO po pb bbbbbbbbbbbbbbbb', '   oo'
-))
-moveBlockTo(6, -1, door)
-moveBlockTo(-2, -3, door)
+# moveFromFile(door, "opening/7th_piston_optimized.txt", State(
+#     'ppppppppp p po pO po pb bbbbbbbbbbbbbbbb', '   oo'
+# ))
+# moveBlockTo(6, -1, door)
+# moveBlockTo(-2, -3, door)
+moveBlockTo(7, -1, door)
 retractCustom([11, 17, 18, 19, 22], door)
 
 # 8th

@@ -405,7 +405,7 @@ def powerPiston(piston, state: State):
             (5,  'general/power_5.txt',       '*ppppp   f    ~',      'o*',     'p p po pO po ',      '   o'),
             (6,  'general/power_6.txt',     '*ppppppp   f     ~',     'o*',   'p p pp po Po po ',     '   o'),
             (7,  'general/power_7.txt',     '*ppppppp   f      ~',    'o*',   'p p p p pofpo po ',    '   o'),
-            # (8,  'general/power_8.txt',     '*ppppppp   f       ~',   'o*',   'p p p po pO po po ',   '    '),
+            # (8,  'general/power_8.txt',     '*ppppppp   f       ~',   'o*',   'p p p po pO po po ',   '    '), # TESTED AND ARE BROKEN
             # (9,  'general/power_9.txt',   '*ppppppppp   f        ~',  'o*', 'p p p pp po Po po po ',  '    '),
             # (10, 'general/power_10.txt',  '*ppppppppp   f         ~', 'o*', 'p p p p p po po po po ', '    '),
         ]

@@ -11,7 +11,7 @@ def simplifyWithPasses(door: State, passes):
     print("before optimization: ", len1 := len(door.moves))
 
     begin = time()
-    for _ in range(3):
+    for _ in range(10):
         for pss in passes:
             pss(door)
     end = time()

@@ -4,7 +4,7 @@ from time import time
 
 
 def simplify3working(door):
-    workingPasses = [passRmCommonPatternsNoK, passRmCommonPatterns]
+    workingPasses = [passRmCommonPatterns, passRmCommonPatternsNoK]
     simplifyWithPasses(door, workingPasses)
 
 def simplifyWithPasses(door: State, passes):

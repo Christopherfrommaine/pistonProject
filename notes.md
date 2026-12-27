@@ -36,7 +36,16 @@ Coming back to this after a while. Running the following:
     - optOb=True(0)
     - passes: rmCommonNoK, rmCommon
     - see the git push "coming back near christmas"
+    That is,
+optOb=True(0), newCustomExtensions=?, newCustomFiles=True, rmWithK=True
+    Didnt work! Failed during opening
+
+optOb=True(0), manualOpt=True, customExtensions=?, rmWithK=False
+    didnt work
+
+optOb=True(0), manualOpt=False, customExtensions=?, rmWithK=True
+    didnt work too
+
+optOb=True(0), manualOpt=True, customExtensions=?, rmWithK=False
     
-
-
 

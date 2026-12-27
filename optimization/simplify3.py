@@ -4,14 +4,14 @@ from time import time
 
 
 def simplify3working(door):
-    workingPasses = [passRmCommonPatterns, passRmCommonPatternsNoK]
+    workingPasses = [passRmCommonPatternsNoK, passRmCommonPatterns]
     simplifyWithPasses(door, workingPasses)
 
 def simplifyWithPasses(door: State, passes):
     print("before optimization: ", len1 := len(door.moves))
 
     begin = time()
-    for _ in range(10):
+    for _ in range(3):
         for pss in passes:
             pss(door)
     end = time()

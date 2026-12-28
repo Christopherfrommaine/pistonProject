@@ -96,7 +96,7 @@ retractCustom([11, 17, 18, 19, 22], door)
 
 
 # 12th
-moveFromFile(door, "opening/11th_piston_optimized.txt", State(
+moveFromFile(door, "opening/12th_piston_optimized.txt", State(
     'ppppp p p p p pofpo po po pb bbbbbbbbbbbb    ', '    o'
 ))
 moveBlockTo(10, -3, door) # Move piston down   # OOOOOOOOOOOOF
